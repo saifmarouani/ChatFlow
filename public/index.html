@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatFlow | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1>💬 ChatFlow</h1>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </div>
+  </nav>
+
+  <section class="home">
+    <div class="welcome">
+      <h2>Welcome to ChatFlow</h2>
+      <p>Connect and chat in real time with users across the globe.</p>
+      <div class="buttons">
+        <a href="register.html" class="btn">Register</a>
+        <a href="login.html" class="btn">Login</a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const token = localStorage.getItem("token");
+    if (token) window.location.href = "chat.html";
+  </script>
+</body>
+</html>

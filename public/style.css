@@ -1,0 +1,210 @@
+/* ========= GLOBAL ========= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0d1117;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========= NAVBAR ========= */
+.navbar {
+  background: #161b22;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar h1 {
+  color: #00b4d8;
+}
+
+.nav-links a, .nav-links button {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 1.2rem;
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-links a:hover, .nav-links button:hover {
+  color: #00b4d8;
+}
+
+/* ========= HOME PAGE ========= */
+.home {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.welcome h2 {
+  font-size: 2.5rem;
+  color: #00b4d8;
+}
+
+.welcome p {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin: 1rem 0;
+}
+
+.buttons .btn {
+  display: inline-block;
+  margin: 0 0.5rem;
+  background: #00b4d8;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.buttons .btn:hover {
+  background: #0096c7;
+}
+
+/* ========= AUTH PAGES ========= */
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  padding-top: 80px;
+}
+
+.auth-box {
+  background: #161b22;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,180,216,0.2);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.auth-box input, .auth-box button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.auth-box input {
+  background: #0d1117;
+  color: #fff;
+  border: 1px solid #333;
+}
+
+.auth-box button {
+  background: #00b4d8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-box button:hover {
+  background: #0096c7;
+}
+
+/* ========= CHAT PAGE ========= */
+.chat-page {
+  flex: 1;
+  padding-top: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 100vh;
+}
+
+#messages {
+  flex: 1;
+  overflow-y: auto;
+  list-style: none;
+  padding: 1rem;
+  background: #0d1117;
+}
+
+#messages li {
+  margin-bottom: 0.5rem;
+  padding: 10px 15px;
+  background: #161b22;
+  border-radius: 8px;
+  width: fit-content;
+  max-width: 70%;
+  animation: fadeIn 0.3s;
+}
+
+.chat-input {
+  display: flex;
+  background: #161b22;
+  padding: 10px;
+  position: sticky;
+  bottom: 0;
+}
+
+.chat-input input {
+  flex: 1;
+  border: none;
+  background: #0d1117;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  margin-right: 10px;
+}
+
+.chat-input button {
+  background: #00b4d8;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.chat-input button:hover {
+  background: #0096c7;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========= RESPONSIVE ========= */
+@media (max-width: 768px) {
+  .nav-links a, .nav-links button {
+    margin-left: 0.7rem;
+  }
+
+  .welcome h2 {
+    font-size: 1.8rem;
+  }
+
+  .chat-input button {
+    padding: 10px;
+  }
+}
